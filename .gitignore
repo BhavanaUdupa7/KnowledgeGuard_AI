@@ -37,3 +37,11 @@ models/
 # Generated temporary files
 .DS_Store
 Thumbs.db
+
+# Institutional source documents and processed data
+data/raw_documents/
+data/processed/
+
+# Streamlit temporary files
+.virtual_documents/
+.streamlit/secrets.toml

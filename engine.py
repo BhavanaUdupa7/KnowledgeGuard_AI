@@ -507,17 +507,55 @@ def save_review(user, alert_id, decision, comments):
 
 
 # ---------- analysis with the saved models ----------
-@st.cache_resource(show_spinner="Loading your saved models...")
+@st.cache_resource(show_spinner="Loading KnowledgeGuard AI models...")
 def models():
+    """Load local models, or download them from the private Hugging Face repo."""
+    import os
+    import torch
     from sentence_transformers import SentenceTransformer
     from transformers import AutoTokenizer, AutoModelForSequenceClassification
+
     folder = BASE_DIR / "models"
-    semantic, nli = folder / "semantic_model", folder / "nli_model"
+    semantic = folder / "semantic_model"
+    nli = folder / "nli_model"
+
+    # Keep local development unchanged; use Hugging Face only when folders
+    # are absent (as they will be on the hosted Streamlit app).
+    if not (semantic.is_dir() and nli.is_dir()):
+        repo_id = os.getenv("HF_REPO_ID", "BhavanaUdupa7/knowledgeguard-models")
+        token = os.getenv("HF_TOKEN", "")
+        if not token:
+            try:
+                token = st.secrets.get("HF_TOKEN", "")
+            except Exception:
+                token = ""
+        if not token:
+            raise RuntimeError(
+                "The model folders are not available locally. Add HF_TOKEN "
+                "to Streamlit Cloud Secrets to download the private models."
+            )
+
+        from huggingface_hub import snapshot_download
+        downloaded = Path(snapshot_download(
+            repo_id=repo_id,
+            token=token,
+            allow_patterns=["semantic_model/**", "nli_model/**"],
+        ))
+        semantic = downloaded / "semantic_model"
+        nli = downloaded / "nli_model"
+
     for path in (semantic, nli):
         if not path.is_dir():
-            raise FileNotFoundError(f"Saved model not found: {path}")
-    return (SentenceTransformer(str(semantic)), AutoTokenizer.from_pretrained(str(nli)),
-            AutoModelForSequenceClassification.from_pretrained(str(nli)).eval())
+            raise FileNotFoundError(f"Saved model folder not found: {path}")
+
+    semantic_model = SentenceTransformer(str(semantic), device="cpu")
+    tokenizer = AutoTokenizer.from_pretrained(str(nli), local_files_only=True)
+    nli_model = AutoModelForSequenceClassification.from_pretrained(
+        str(nli), local_files_only=True
+    )
+    nli_model.to(torch.device("cpu"))
+    nli_model.eval()
+    return semantic_model, tokenizer, nli_model
 
 
 def relation(premise, hypothesis):
