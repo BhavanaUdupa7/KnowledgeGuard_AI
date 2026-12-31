@@ -1,0 +1,16 @@
+premise,hypothesis,actual_label
+Employees must obtain manager approval before taking leave.,Employees can take leave without manager approval.,contradiction
+Employees are entitled to 20 days of annual paid leave.,Employees are entitled to 24 days of annual paid leave.,contradiction
+Employees must work from the office five days per week.,Employees are allowed to work remotely five days per week.,contradiction
+The office working hours are from 9 AM to 6 PM.,The office working hours are from 10 AM to 7 PM.,contradiction
+Employees must submit attendance before 10 AM.,Employees must submit attendance before 9:30 AM.,neutral
+Employees can work remotely for three days per week.,Employees are permitted to work from home three days every week.,entailment
+Employees must obtain approval from their manager before taking leave.,Manager approval is required before employees take leave.,entailment
+The office operates between 9 AM and 6 PM.,Office working hours are 9 AM to 6 PM.,entailment
+Employees are entitled to 24 days of annual paid leave.,Every employee receives 24 days of paid leave annually.,neutral
+Employees must rotate their passwords every 90 days.,Password changes are required once every 90 days.,entailment
+Employees can work remotely for three days per week.,Employees receive a monthly travel allowance.,neutral
+The company provides 20 days of annual paid leave.,The company provides health insurance to employees.,neutral
+Employees must obtain manager approval before taking leave.,Employees must complete cybersecurity training.,neutral
+The office working hours are from 9 AM to 6 PM.,Employees receive performance bonuses every year.,neutral
+Employees must rotate their passwords every 90 days.,Employees are allowed to work remotely twice a week.,neutral

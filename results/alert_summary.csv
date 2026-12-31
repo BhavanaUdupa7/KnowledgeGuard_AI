@@ -1,0 +1,7 @@
+Metric,Count
+Total Alerts,6
+High Priority Alerts,1
+Normal Priority Alerts,5
+Numerical Comparison Alerts,5
+NLI-based Contradiction Alerts,1
+Requires Human Review,6

@@ -1,0 +1,20 @@
+document_1,sentence_1,document_2,sentence_2,similarity_score
+HR_Policy_2024.txt,The standard working hours are 9 AM to 6 PM.,HR_Policy_2025.txt,The standard working hours are 9 AM to 6 PM.,1.0
+Employee_Handbook.txt,Employees can work remotely for three days per week.,HR_Policy_2024.txt,Employees are allowed to work remotely for three days per week.,0.9726
+HR_Policy_2024.txt,Employees must mark their attendance before 10 AM every working day.,HR_Policy_2025.txt,Employees must mark their attendance before 9:30 AM every working day.,0.9709
+HR_Policy_2024.txt,Employees are allowed to work remotely for three days per week.,HR_Policy_2025.txt,Employees are allowed to work remotely for two days per week.,0.9482
+Employee_Handbook.txt,Employees receive 20 days of paid leave annually.,HR_Policy_2024.txt,Employees are entitled to 20 days of annual paid leave every year.,0.9373
+HR_Policy_2024.txt,Employees are entitled to 20 days of annual paid leave every year.,HR_Policy_2025.txt,Employees are entitled to 24 days of annual paid leave every year.,0.9265
+Employee_Handbook.txt,Employees can work remotely for three days per week.,HR_Policy_2025.txt,Employees are allowed to work remotely for two days per week.,0.9243
+Employee_Handbook.txt,Employees receive 20 days of paid leave annually.,HR_Policy_2025.txt,Employees are entitled to 24 days of annual paid leave every year.,0.8491
+HR_Policy_2024.txt,Employees must obtain prior approval from their department manager before submitting a leave request.,HR_Policy_2025.txt,Employees do not need prior approval from their department manager before submitting a leave request.,0.8335
+Employee_Handbook.txt,Employees must follow company policies and maintain professional behaviour.,IT_Guidelines.txt,Employees must use their authorised credentials to access company systems.,0.607
+HR_Policy_2024.txt,The standard working hours are 9 AM to 6 PM.,HR_Policy_2025.txt,Employees must mark their attendance before 9:30 AM every working day.,0.5316
+HR_Policy_2025.txt,Employees are allowed to work remotely for two days per week.,IT_Guidelines.txt,Employees must change their passwords every 90 days.,0.5082
+HR_Policy_2024.txt,Employees must mark their attendance before 10 AM every working day.,HR_Policy_2025.txt,The standard working hours are 9 AM to 6 PM.,0.5005
+HR_Policy_2024.txt,Employees are allowed to work remotely for three days per week.,IT_Guidelines.txt,Employees must change their passwords every 90 days.,0.4968
+HR_Policy_2025.txt,Employees are entitled to 24 days of annual paid leave every year.,IT_Guidelines.txt,Employees must change their passwords every 90 days.,0.4816
+Employee_Handbook.txt,Employees can work remotely for three days per week.,IT_Guidelines.txt,Employees must change their passwords every 90 days.,0.4754
+HR_Policy_2024.txt,Employees are allowed to work remotely for three days per week.,HR_Policy_2025.txt,Employees are entitled to 24 days of annual paid leave every year.,0.473
+HR_Policy_2024.txt,Employees are entitled to 20 days of annual paid leave every year.,IT_Guidelines.txt,Employees must change their passwords every 90 days.,0.4689
+Employee_Handbook.txt,Employees can work remotely for three days per week.,HR_Policy_2025.txt,Employees are entitled to 24 days of annual paid leave every year.,0.466

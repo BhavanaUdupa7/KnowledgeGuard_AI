@@ -1,0 +1,16 @@
+premise,hypothesis,actual_label,predicted_label,contradiction_score,entailment_score,neutral_score,correct_prediction
+Employees must obtain manager approval before taking leave.,Employees can take leave without manager approval.,contradiction,contradiction,0.9946368336677551,0.0006384436856023967,0.0047246478497982025,True
+Employees are entitled to 20 days of annual paid leave.,Employees are entitled to 24 days of annual paid leave.,contradiction,contradiction,0.996317982673645,0.00039870792534202337,0.003283238736912608,True
+Employees must work from the office five days per week.,Employees are allowed to work remotely five days per week.,contradiction,contradiction,0.9176325798034668,0.04451780766248703,0.03784956783056259,True
+The office working hours are from 9 AM to 6 PM.,The office working hours are from 10 AM to 7 PM.,contradiction,contradiction,0.9966776371002197,0.0006752983317710459,0.002647017128765583,True
+Employees must submit attendance before 10 AM.,Employees must submit attendance before 9:30 AM.,neutral,neutral,0.3863299787044525,0.022708319127559662,0.5909616947174072,True
+Employees can work remotely for three days per week.,Employees are permitted to work from home three days every week.,entailment,entailment,9.479555592406541e-05,0.9955431818962097,0.004362022038549185,True
+Employees must obtain approval from their manager before taking leave.,Manager approval is required before employees take leave.,entailment,entailment,7.383893535006791e-05,0.9965895414352417,0.0033365858253091574,True
+The office operates between 9 AM and 6 PM.,Office working hours are 9 AM to 6 PM.,entailment,entailment,0.00018248580454383045,0.9961022138595581,0.0037153027951717377,True
+Employees are entitled to 24 days of annual paid leave.,Every employee receives 24 days of paid leave annually.,neutral,neutral,0.00045220108586363494,0.47696876525878906,0.5225789546966553,True
+Employees must rotate their passwords every 90 days.,Password changes are required once every 90 days.,entailment,entailment,0.06146292760968208,0.7745752930641174,0.1639617532491684,True
+Employees can work remotely for three days per week.,Employees receive a monthly travel allowance.,neutral,neutral,0.0011044254060834646,0.00028537720208987594,0.9986101388931274,True
+The company provides 20 days of annual paid leave.,The company provides health insurance to employees.,neutral,neutral,0.001058084424585104,0.00046818272676318884,0.9984737038612366,True
+Employees must obtain manager approval before taking leave.,Employees must complete cybersecurity training.,neutral,neutral,0.02655329369008541,6.647238478763029e-05,0.9733802080154419,True
+The office working hours are from 9 AM to 6 PM.,Employees receive performance bonuses every year.,neutral,neutral,0.002496866974979639,4.114569310331717e-05,0.9974619150161743,True
+Employees must rotate their passwords every 90 days.,Employees are allowed to work remotely twice a week.,neutral,contradiction,0.970763623714447,0.00025474652647972107,0.0289816465228796,False

@@ -1,0 +1,15 @@
+ABC Technologies
+Information Technology Guidelines
+Effective Date: 01 February 2025
+
+1. Password Security
+Employees must change their passwords every 90 days.
+
+2. Data Security
+Confidential company information must not be shared with unauthorised individuals.
+
+3. Software Updates
+All company systems must receive security updates regularly.
+
+4. Access Control
+Employees must use their authorised credentials to access company systems.

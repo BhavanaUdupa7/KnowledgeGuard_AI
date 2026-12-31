@@ -1,0 +1,60 @@
+document_id,filename,file_type,content,headings,total_headings,total_sentences
+Employee_Handbook,Employee_Handbook.txt,.txt,"ABC Technologies
+Employee Handbook
+Last Updated: 15 June 2024
+
+1. Remote Work
+Employees can work remotely for three days per week.
+
+2. Annual Leave
+Employees receive 20 days of paid leave annually.
+
+3. Employee Conduct
+Employees must follow company policies and maintain professional behaviour.",Employee Handbook | Last Updated: 15 June 2024 | 1. Remote Work | 2. Annual Leave | 3. Employee Conduct,5,3
+HR_Policy_2024,HR_Policy_2024.txt,.txt,"ABC Technologies
+Human Resources Policy
+Effective Date: 01 January 2024
+
+1. Remote Work Policy
+Employees are allowed to work remotely for three days per week.
+
+2. Annual Leave Policy
+Employees are entitled to 20 days of annual paid leave every year.
+Employees must obtain prior approval from their department manager before submitting a leave request.
+
+3. Working Hours
+The standard working hours are 9 AM to 6 PM.
+
+4. Attendance Policy
+Employees must mark their attendance before 10 AM every working day.",Human Resources Policy | Effective Date: 01 January 2024 | 1. Remote Work Policy | 2. Annual Leave Policy | 3. Working Hours | 4. Attendance Policy,6,5
+HR_Policy_2025,HR_Policy_2025.txt,.txt,"ABC Technologies
+Human Resources Policy
+Effective Date: 01 January 2025
+
+1. Remote Work Policy
+Employees are allowed to work remotely for two days per week.
+
+2. Annual Leave Policy
+Employees are entitled to 24 days of annual paid leave every year.
+Employees do not need prior approval from their department manager before submitting a leave request.
+
+3. Working Hours
+The standard working hours are 9 AM to 6 PM.
+
+4. Attendance Policy
+Employees must mark their attendance before 9:30 AM every working day.",Human Resources Policy | Effective Date: 01 January 2025 | 1. Remote Work Policy | 2. Annual Leave Policy | 3. Working Hours | 4. Attendance Policy,6,5
+IT_Guidelines,IT_Guidelines.txt,.txt,"ABC Technologies
+Information Technology Guidelines
+Effective Date: 01 February 2025
+
+1. Password Security
+Employees must change their passwords every 90 days.
+
+2. Data Security
+Confidential company information must not be shared with unauthorised individuals.
+
+3. Software Updates
+All company systems must receive security updates regularly.
+
+4. Access Control
+Employees must use their authorised credentials to access company systems.",Information Technology Guidelines | Effective Date: 01 February 2025 | 1. Password Security | 2. Data Security | 3. Software Updates | 4. Access Control,6,4

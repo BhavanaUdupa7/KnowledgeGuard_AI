@@ -1,0 +1,24 @@
+document_id,filename,heading_id,heading
+Employee_Handbook,Employee_Handbook.txt,1,Employee Handbook
+Employee_Handbook,Employee_Handbook.txt,2,Last Updated: 15 June 2024
+Employee_Handbook,Employee_Handbook.txt,3,1. Remote Work
+Employee_Handbook,Employee_Handbook.txt,4,2. Annual Leave
+Employee_Handbook,Employee_Handbook.txt,5,3. Employee Conduct
+HR_Policy_2024,HR_Policy_2024.txt,1,Human Resources Policy
+HR_Policy_2024,HR_Policy_2024.txt,2,Effective Date: 01 January 2024
+HR_Policy_2024,HR_Policy_2024.txt,3,1. Remote Work Policy
+HR_Policy_2024,HR_Policy_2024.txt,4,2. Annual Leave Policy
+HR_Policy_2024,HR_Policy_2024.txt,5,3. Working Hours
+HR_Policy_2024,HR_Policy_2024.txt,6,4. Attendance Policy
+HR_Policy_2025,HR_Policy_2025.txt,1,Human Resources Policy
+HR_Policy_2025,HR_Policy_2025.txt,2,Effective Date: 01 January 2025
+HR_Policy_2025,HR_Policy_2025.txt,3,1. Remote Work Policy
+HR_Policy_2025,HR_Policy_2025.txt,4,2. Annual Leave Policy
+HR_Policy_2025,HR_Policy_2025.txt,5,3. Working Hours
+HR_Policy_2025,HR_Policy_2025.txt,6,4. Attendance Policy
+IT_Guidelines,IT_Guidelines.txt,1,Information Technology Guidelines
+IT_Guidelines,IT_Guidelines.txt,2,Effective Date: 01 February 2025
+IT_Guidelines,IT_Guidelines.txt,3,1. Password Security
+IT_Guidelines,IT_Guidelines.txt,4,2. Data Security
+IT_Guidelines,IT_Guidelines.txt,5,3. Software Updates
+IT_Guidelines,IT_Guidelines.txt,6,4. Access Control

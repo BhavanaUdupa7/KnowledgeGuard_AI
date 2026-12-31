@@ -1,0 +1,39 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite database and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Uploaded institutional documents and extracted text
+data/institutional_documents/
+data/extracted_text/
+data/database/
+
+# ML model files
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Generated temporary files
+.DS_Store
+Thumbs.db
