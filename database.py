@@ -17,7 +17,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Iterator, Optional
 
-BASE_DIR = Path(os.getenv("KNOWLEDGEGUARD_DIR", r"D:\KnowledgeGuard_AI"))
+BASE_DIR = Path(
+    os.getenv("KNOWLEDGEGUARD_DIR", Path(__file__).resolve().parent)
+).resolve()
 DATA_DIR = BASE_DIR / "data"
 DATABASE_DIR = DATA_DIR / "database"
 DATABASE_PATH = DATABASE_DIR / "knowledgeguard.db"

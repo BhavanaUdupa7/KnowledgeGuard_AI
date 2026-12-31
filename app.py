@@ -14,7 +14,9 @@ import engine
 
 st.set_page_config(page_title="KnowledgeGuard AI", page_icon="🛡️", layout="wide")
 
-BASE_DIR = Path(os.getenv("KNOWLEDGEGUARD_DIR", r"D:\KnowledgeGuard_AI"))
+BASE_DIR = Path(
+    os.getenv("KNOWLEDGEGUARD_DIR", Path(__file__).resolve().parent)
+).resolve()
 RESULTS_DIR = BASE_DIR / "results"
 REVIEW_FILE = RESULTS_DIR / "human_review_records.csv"
 REVIEW_COLUMNS = ["alert_id", "reviewer", "decision", "comments", "reviewed_at"]
